@@ -18,10 +18,10 @@ export default function Contact() {
 
                     <div className="flex flex-col justify-end items-start gap-6">
                         <Link
-                            href="mailto:contact@example.com"
+                            href="mailto:vishwamartur@gmail.com"
                             className="text-2xl md:text-3xl text-gray-400 hover:text-white transition-colors border-b border-white/10 hover:border-white pb-2"
                         >
-                            contact@example.com
+                            vishwamartur@gmail.com
                         </Link>
                         <div className="flex gap-6 mt-8">
                             <Link href="https://www.linkedin.com/in/vishwa-martur/" className="text-gray-500 hover:text-white transition-colors">LINKEDIN</Link>
