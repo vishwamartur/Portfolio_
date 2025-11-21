@@ -1,6 +1,17 @@
 {
   "name": "portfolio",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "A human-centric, editorial-style portfolio crafted with Next.js, Three.js, and Tailwind CSS.",
+  "keywords": [
+    "portfolio",
+    "nextjs",
+    "threejs",
+    "tailwindcss",
+    "bento-grid",
+    "editorial-design",
+    "react"
+  ],
+  "homepage": "https://github.com/vishwamartur/Portfolio_",
   "private": true,
   "scripts": {
     "dev": "next dev",
